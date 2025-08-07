@@ -1,0 +1,111 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            overflow: hidden;
+        }
+
+        .half {
+            position: absolute;
+            width: 50%;
+            height: 100%;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding: 20px;
+        }
+
+        .left {
+            background-color: lightgray;
+        }
+
+        .right {
+            background-color: lime;
+            left: 50%;
+        }
+
+         .two {
+            background-color: greenyellow;
+            left: 50%;
+            top: 10%;
+        }
+
+        .three {
+            background-color: darkseagreen;
+            left: 50%;
+            top: 20%;
+        }
+
+          .four {
+            background-color: seagreen;
+            left: 50%;
+            top: 30%;
+        }
+
+          .five {
+            background-color: lawngreen;
+            left: 50%;
+            top: 40%;
+        }
+
+          .six {
+            background-color: palegreen;
+            left: 50%;
+            top: 50%;
+        }
+
+          .seven {
+            background-color: lightgreen;
+            left: 50%;
+            top: 60%;
+        }
+
+         .eight{
+            background-color: forestgreen;
+            left: 50%;
+            top: 70%;
+        }
+
+         .nine{
+            background-color: mediumseagreen;
+            left: 50%;
+            top: 80%;
+        }
+
+          .ten{
+            background-color: springgreen;
+            left: 50%;
+            top: 80%;
+        }
+
+         .tenone{
+            background-color: yellowgreen;
+            left: 50%;
+            top: 90%;
+        }
+
+
+        .content {
+            height: 200%;
+        }
+
+
+        h2 {
+            position: fixed;
+        }
+
+        p {
+            padding-top: 50px;
+        }
+
+        img {
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        @media screen and (max-width: 704px) {
+
+}
+
